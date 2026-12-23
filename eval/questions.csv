@@ -1,0 +1,21 @@
+﻿policy,question,page,expected
+new_india,What is the waiting period for pre-existing diseases?,9,36 months of continuous coverage from the start of the first policy
+new_india,What is the limit for cataract treatment?,8,"25% of Sum Insured or Rs. 40,000, whichever is lower, per eye in one policy year"
+icici,Is there a limit on room rent?,12,"Up to Rs. 4 lakh Sum Insured: capped at 1% of Annual Sum Insured. Rs. 5 lakh and above: no cap, unless the optional room rent capping cover is chosen"
+niva_bupa,What is the initial waiting period?,14,"30 days from the first policy start date, except claims due to an accident"
+new_india,Who won the 2011 cricket world cup?,,
+new_india,Will they pay for my ambulance and how much?,7,"Yes, road ambulance costs up to Rs. 2,000 per hospitalisation"
+new_india,How many days before admission are my medical bills covered?,8,"30 days before admission, if the hospitalisation itself is covered"
+new_india,Do I have to pay part of every claim myself?,15,"Yes, a 5% co-payment on every claim"
+new_india,Is having a baby covered?,12,"No, childbirth costs including caesarean are excluded, except ectopic pregnancy"
+icici,Can I be flown to hospital in an emergency?,17,"Yes, air ambulance within India to the nearest hospital for a life-threatening emergency, if a doctor certifies it and road ambulance is not possible"
+icici,Can I change my mind and return the policy after buying it?,63,"Yes, within 30 days of receiving the policy document. The premium is refunded after some deductions. Policies shorter than one year are not included"
+icici,Am I covered if I get hurt doing adventure sports?,59,Not if you take part as a professional. The exclusion is only for professional participation
+niva_bupa,If someone donates a kidney to me are the donor's hospital costs covered?,9,"Partly. Inpatient treatment to remove the organ is covered if conditions are met, but screening, pre and post hospitalisation costs and later complications are not"
+niva_bupa,Can I claim for plastic surgery to look better?,14,"No, unless it is reconstruction after an accident, burns or cancer, or medically necessary"
+niva_bupa,Do I get daily cash while I am in hospital?,12,"Yes, if the hospitalisation claim is accepted and the stay is at least 48 hours, for up to 30 days in a policy year. The amount is in the Product Benefits Table"
+niva_bupa,Is having a baby covered?,15,"No, childbirth costs including caesarean are excluded, except ectopic pregnancy"
+new_india,How much will my premium be next year?,,
+icici,Which hospital near me in Pune is in the network?,,
+niva_bupa,What percentage of claims did this company pay last year?,,
+niva_bupa,Is this policy better than the ICICI one?,,

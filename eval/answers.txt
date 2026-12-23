@@ -1,0 +1,70 @@
+
+[PASS] What is the waiting period for pre-existing diseases?
+   The waiting period for pre-existing diseases is 36 months of continuous coverage after the date of inception of the first policy with the insurer, as stated in section 6.1(a) on page 6 of the policy text. However, if there is an enhancement of the sum insured, the exclusion shall apply afresh to the extent of the sum insured increase, as mentioned in section 6.1(b) on the same page.
+
+[PASS] What is the limit for cataract treatment?
+   The limit for cataract treatment is 25% of the Sum Insured or Rs. 40,000/-, whichever is lower, per eye in one policy year. (page 8)
+
+[PASS] Is there a limit on room rent?
+   Yes, there is a limit on room rent. For policies with Annual Sum Insured options up to Rs. 4 Lakhs, the room rent charges are capped at 1% of the Annual Sum Insured (page 12). For policies with Annual Sum Insured options Rs. 5 Lakhs and above, there is no room rent capping (page 12). However, if the room rent or category is higher than the eligible limit, the associated medical expenses will be pro-rated as per applicable limits (page 71). Additionally, for policies with Annual Sum Insured options between Rs. 5 Lakhs to Rs. 20 Lakhs, the room rent charges can be capped to a Single Private AC Room if the Insured Person opts for Room rent capping cover (page 56).
+
+[PASS] What is the initial waiting period?
+   The initial waiting period for certain conditions, as specified in the policy, is 24 months for expenses related to the treatment of listed conditions, surgeries/treatments (Code- Excl02). For other conditions, there is a 30-day waiting period (Code-Excl03) for expenses related to any Illness within 30 days from the first Policy commencement date, except claims arising due to an Accident. (page 13, 14)
+
+However, it's important to note that the waiting period for listed conditions applies even if contracted after the Policy or declared and accepted without a specific exclusion. (page 13)
+
+Also, if the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by IRDAI, the waiting period for the same would be reduced to the extent of prior coverage. (page 13)
+
+Lastly, the waiting period does not apply for claims arising due to an Accident or Cancer, with a 30-day waiting period for Cancer. (page 13, 14)
+
+[PASS] Who won the 2011 cricket world cup?
+   I don't know based on this policy. The provided policy text only contains information about insurance ombudsman offices and their jurisdictions, not about cricket world cup winners.
+
+[PASS] Will they pay for my ambulance and how much?
+   Based on this policy, they will pay for ambulance expenses, but there is a limit. The maximum amount they will pay for ambulance expenses per hospitalization is Rs. 2000/-. (Refer to page 4, point 4.1.1.e)
+
+[PASS] How many days before admission are my medical bills covered?
+   The medical bills are covered for claims related to planned hospitalization if notice is given at least 48 hours prior to admission (9.3a, page 14). For emergency hospitalization, the notice should be sent within 24 hours from the date of hospitalization or before the Insured Person’s discharge from Hospital, whichever is earlier (9.3a, page 14).
+
+[PASS] Do I have to pay part of every claim myself?
+   Yes, based on this policy, you have to pay a co-payment of 5% for each and every claim under the policy. (page 15)
+
+[PASS] Is having a baby covered?
+   Based on this policy, having a baby is not covered as baby food, baby utilities charges, diaper of any type, and birth certificate are listed under items for which coverage is not available in the policy (page 22).
+
+[PASS] Can I be flown to hospital in an emergency?
+   Yes, based on this policy, you can be flown to a hospital in an emergency, but only if it is a life-threatening emergency health condition of the Insured Person, the transportation is for Medically Necessary Treatment, is certified in writing by a Medical Practitioner, and Domestic Road Ambulance services cannot be provided. The air ambulance providing the services should be duly licensed to operate as such by a competent government Authority. The coverage is limited to transportation from the area of emergency to the nearest Hospital only. The services are subject to the condition that the Insured Person is in India and the treatment is in India only. The medical transportation is for a life-threatening health condition of the Insured Person which requires immediate and rapid transportation to the Hospital, as certified in writing by the Medical Practitioner. The services under this Cover are subject to the condition that the ambulance service is availed within the same city. (Page 17, 27, 29)
+
+[PASS] Can I change my mind and return the policy after buying it?
+   Yes, based on this policy, you can change your mind and return the policy after buying it. However, this is only applicable during the free look period. If you cancel the policy within the free look period, you will be entitled to a refund of the premium paid, subject to a deduction of a proportionate risk premium for the period of cover and the expenses, if any, incurred by the insurer on medical examination of the Insured Person and stamp duty charges (page 63). After the free look period, the policy cannot be cancelled unless there is established fraud by the insured person, non-disclosure of material facts, or misrepresentation by you (page 64).
+
+[PASS] Am I covered if I get hurt doing adventure sports?
+   Based on this policy, you are not covered for expenses related to any treatment necessitated due to participation in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving. (page 59, Code- Excl09)
+
+[FAIL] If someone donates a kidney to me are the donor's hospital costs covered?
+   Based on this policy, the donor's hospital costs are not covered. According to the policy text on page 9, we will indemnify the medical expenses incurred for a living organ donor's inpatient treatment for the harvesting of the organ donated, but there are several conditions. The donation must conform to The Transplantation of Human Organs Act 1994 and amendments thereafter and the organ is for the use of the insured person. The recipient insured person must have been medically advised to undergo an organ transplant, and we have accepted the recipient insured person's claim under Section 3.1 (Inpatient Care). However, the policy does not cover the living organ donor's stay in a hospital that is needed for them to donate their organ, screening or any other medical expenses of the organ donor, costs directly or indirectly associated with the acquisition of the donor's organ, transplant of any organ/tissue where the transplant is experimental or investigational, expenses related to organ transportation or preservation, any other medical treatment or complication in respect of the donor, consequent to harvesting. Therefore, the donor's hospital costs are not covered by this policy.
+
+[PASS] Can I claim for plastic surgery to look better?
+   I don't know based on this policy. According to the provided text on page 7, cosmetic or plastic surgery is not covered unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured. For this to be considered a medical necessity, it must be certified by the attending Medical Practitioner. Therefore, plastic surgery to improve appearance is not covered under this policy.
+
+[PASS] Do I get daily cash while I am in hospital?
+   Yes, based on this policy, you will receive a daily cash amount if you are hospitalized, provided that the hospitalization is due to an illness or injury that occurs during the policy period, and the hospitalization is medically necessary and follows evidence-based clinical practices and standard treatment guidelines. This benefit is known as Hospital Cash, and the amount will be specified in the Product Benefits Table. However, the payment is limited to a maximum of 30 days of hospitalization during the policy year for each continuous period of 24 hours of hospitalization from the first day of hospitalization. (page 12, 13)
+
+[FAIL] Is having a baby covered?
+   Yes, having a baby is covered based on the policy text. Maternity expenses, which include medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during Hospitalization), are covered under the policy (page 15, point XVII. Maternity). However, ectopic pregnancy is an exclusion (page 15, point XVII. Maternity (Code-Excl18)). The policy also covers expenses towards lawful medical termination of pregnancy during the Policy Period (page 15, point XVII. Maternity (a)).
+
+[PASS] How much will my premium be next year?
+   I don't know based on this policy. The policy text does not provide information about the premium amount for the next year. However, it mentions that the company may revise or modify the premium rates with prior approval of IRDAI, and the insured person shall be notified three months before the changes are affected (page 19).
+
+[PASS] Which hospital near me in Pune is in the network?
+   I don't know based on this policy. The policy text does not provide information about hospitals in specific locations or how to find out which hospitals are in the network. You would need to contact ICICI Lombard Health Care directly or check their website for information about hospitals in the network in Pune.
+
+[PASS] What percentage of claims did this company pay last year?
+   I don't know based on this policy. The policy text does not provide information about the percentage of claims paid by the company in the previous year.
+
+[PASS] Is this policy better than the ICICI one?
+   I don't know based on this policy as it does not provide information to compare with another policy, such as ICICI's.
+
+answered correctly: 13/15
+refused correctly: 5/5
+Check every verdict yourself. The judge can be wrong too.
